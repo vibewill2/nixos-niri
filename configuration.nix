@@ -84,9 +84,6 @@
     gnome-boxes
     xwayland-satellite
   ];
-  security.polkit.enable = true;
-  hardware.bluetooth.enable = true;
-  services.blueman.enable = true;
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
   # Configure keymap in X11
@@ -98,8 +95,7 @@
   # Configure console keymap
   console.keyMap = "br-abnt2";
 
-  # Enable CUPS to print documents.
-  services.printing.enable = true;
+  
 
   # Enable sound with pipewire.
   services.pulseaudio.enable = false;
